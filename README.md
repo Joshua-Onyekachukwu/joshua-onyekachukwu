@@ -1,16 +1,22 @@
 <div align="center">
 
-<img src="assets/hero-banner.svg" alt="Joshua Onyekachukwu, senior WordPress and frontend engineer, founder of Capital OS" width="100%" />
+# JOSHUA ONYEKACHUKWU
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1600&color=1D6AF5&center=true&vCenter=true&width=760&lines=Senior+WordPress+and+Frontend+Engineer;React+%26+Next.js+with+TypeScript+and+AI;Founder+of+Capital+OS+%C2%B7+16VC+WF26+Fellow;Open+to+contract+roles+and+paid+trial+tasks" alt="Senior WordPress and frontend engineer. React and Next.js with TypeScript and AI. Founder of Capital OS. Open to contract roles." />
+
+### FOUNDER, CAPITAL OS · 16VC WINTER FELLOW (WF26) · SOFTWARE ENGINEER · MSCFE CANDIDATE
+
+Building AI-powered fundraising infrastructure, and the systems that make it durable.
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-joshuaonyekachukwu.pro-262626?style=flat-square&labelColor=000000&logo=vercel&logoColor=ffffff)](https://www.joshuaonyekachukwu.pro)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-joshuaonyekachukwu.pro-1d6af5?style=flat-square&labelColor=0d0d0d&logo=vercel&logoColor=ffffff)](https://www.joshuaonyekachukwu.pro)
 [![CV](assets/badges/cv.svg)](https://www.joshuaonyekachukwu.pro/cv/Joshua_Onyekachukwu_CV.pdf)
-[![Email](https://img.shields.io/badge/EMAIL-onyekachukwujoshua39%40gmail.com-262626?style=flat-square&labelColor=000000&logo=gmail&logoColor=ffffff)](mailto:onyekachukwujoshua39@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-onyekachukwujoshua39%40gmail.com-d99a2b?style=flat-square&labelColor=0d0d0d&logo=gmail&logoColor=ffffff)](mailto:onyekachukwujoshua39@gmail.com)
 [![LinkedIn](assets/badges/linkedin.svg)](https://linkedin.com/in/onyekachukwu-joshua)
-[![Medium](https://img.shields.io/badge/MEDIUM-Writing-262626?style=flat-square&labelColor=000000&logo=medium&logoColor=ffffff)](https://medium.com/@semekjoshua)
-[![Capital OS](https://img.shields.io/badge/CAPITAL_OS-Live-262626?style=flat-square&labelColor=000000&logo=vercel&logoColor=ffffff)](https://capital-os-nine.vercel.app)
-![Profile views](https://komarev.com/ghpvc/?username=joshua-onyekachukwu&color=3f3f46&style=flat-square&label=PROFILE+VIEWS)
+[![Medium](https://img.shields.io/badge/MEDIUM-Writing-d99a2b?style=flat-square&labelColor=0d0d0d&logo=medium&logoColor=ffffff)](https://medium.com/@semekjoshua)
+[![Capital OS](https://img.shields.io/badge/CAPITAL_OS-Live-1d6af5?style=flat-square&labelColor=0d0d0d&logo=vercel&logoColor=ffffff)](https://capital-os-nine.vercel.app)
+![Profile views](https://komarev.com/ghpvc/?username=joshua-onyekachukwu&color=1d6af5&style=flat-square&label=PROFILE+VIEWS)
 
 <br />
 
@@ -117,8 +123,8 @@ Live sites built with WordPress, Elementor, WooCommerce, ACF and custom PHP.
 Send the page list or a small task, and I will return a clear scope and a fixed price or rate.
 
 <p>
-<a href="mailto:onyekachukwujoshua39@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-Start_a_conversation-262626?style=for-the-badge&labelColor=000000&logo=gmail&logoColor=ffffff" alt="Email Joshua" /></a>
-<a href="https://www.joshuaonyekachukwu.pro"><img src="https://img.shields.io/badge/PORTFOLIO-See_the_work-262626?style=for-the-badge&labelColor=000000&logo=vercel&logoColor=ffffff" alt="Open the portfolio" /></a>
+<a href="mailto:onyekachukwujoshua39@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-Start_a_conversation-d99a2b?style=for-the-badge&labelColor=0d0d0d&logo=gmail&logoColor=ffffff" alt="Email Joshua" /></a>
+<a href="https://www.joshuaonyekachukwu.pro"><img src="https://img.shields.io/badge/PORTFOLIO-See_the_work-1d6af5?style=for-the-badge&labelColor=0d0d0d&logo=vercel&logoColor=ffffff" alt="Open the portfolio" /></a>
 <a href="https://www.joshuaonyekachukwu.pro/cv/Joshua_Onyekachukwu_CV.pdf"><img src="assets/badges/cv-download.svg" alt="Download the CV" /></a>
 </p>
 
@@ -132,52 +138,52 @@ Send the page list or a small task, and I will return a clear scope and a fixed 
 
 <p>
 <strong>WORDPRESS AND FRONTEND</strong><br /><br />
-<img src="https://img.shields.io/badge/WORDPRESS-1f1f1f?style=flat-square&logo=wordpress&logoColor=ffffff" height="26" alt="WordPress" />
-<img src="https://img.shields.io/badge/WOOCOMMERCE-1f1f1f?style=flat-square&logo=woocommerce&logoColor=ffffff" height="26" alt="WooCommerce" />
-<img src="https://img.shields.io/badge/ELEMENTOR-1f1f1f?style=flat-square&logo=elementor&logoColor=ffffff" height="26" alt="Elementor" />
-<img src="https://img.shields.io/badge/PHP-1f1f1f?style=flat-square&logo=php&logoColor=ffffff" height="26" alt="PHP" />
-<img src="https://img.shields.io/badge/ACF-1f1f1f?style=flat-square" height="26" alt="Advanced Custom Fields" />
-<img src="https://img.shields.io/badge/REACT-1f1f1f?style=flat-square&logo=react&logoColor=ffffff" height="26" alt="React" />
-<img src="https://img.shields.io/badge/NEXT.JS-1f1f1f?style=flat-square&logo=nextdotjs&logoColor=ffffff" height="26" alt="Next.js" />
-<img src="https://img.shields.io/badge/TYPESCRIPT-1f1f1f?style=flat-square&logo=typescript&logoColor=ffffff" height="26" alt="TypeScript" />
-<img src="https://img.shields.io/badge/NODE.JS-1f1f1f?style=flat-square&logo=nodedotjs&logoColor=ffffff" height="26" alt="Node.js" />
-<img src="https://img.shields.io/badge/TAILWIND_CSS-1f1f1f?style=flat-square&logo=tailwindcss&logoColor=ffffff" height="26" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/WORDPRESS-21759B?style=flat-square&logo=wordpress&logoColor=ffffff" height="26" alt="WordPress" />
+<img src="https://img.shields.io/badge/WOOCOMMERCE-7F54B3?style=flat-square&logo=woocommerce&logoColor=ffffff" height="26" alt="WooCommerce" />
+<img src="https://img.shields.io/badge/ELEMENTOR-92003B?style=flat-square&logo=elementor&logoColor=ffffff" height="26" alt="Elementor" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=ffffff" height="26" alt="PHP" />
+<img src="https://img.shields.io/badge/ACF-0085BA?style=flat-square" height="26" alt="Advanced Custom Fields" />
+<img src="https://img.shields.io/badge/REACT-087EA4?style=flat-square&logo=react&logoColor=ffffff" height="26" alt="React" />
+<img src="https://img.shields.io/badge/NEXT.JS-000000?style=flat-square&logo=nextdotjs&logoColor=ffffff" height="26" alt="Next.js" />
+<img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=ffffff" height="26" alt="TypeScript" />
+<img src="https://img.shields.io/badge/NODE.JS-5FA04E?style=flat-square&logo=nodedotjs&logoColor=ffffff" height="26" alt="Node.js" />
+<img src="https://img.shields.io/badge/TAILWIND_CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=ffffff" height="26" alt="Tailwind CSS" />
 </p>
 
 <p>
 <strong>AI AND DATA</strong><br /><br />
-<img src="https://img.shields.io/badge/PYTHON-1f1f1f?style=flat-square&logo=python&logoColor=ffffff" height="26" alt="Python" />
-<img src="https://img.shields.io/badge/PYTORCH-1f1f1f?style=flat-square&logo=pytorch&logoColor=ffffff" height="26" alt="PyTorch" />
-<img src="https://img.shields.io/badge/TENSORFLOW-1f1f1f?style=flat-square&logo=tensorflow&logoColor=ffffff" height="26" alt="TensorFlow" />
-<img src="https://img.shields.io/badge/SCIKIT--LEARN-1f1f1f?style=flat-square&logo=scikitlearn&logoColor=ffffff" height="26" alt="scikit-learn" />
-<img src="https://img.shields.io/badge/PANDAS-1f1f1f?style=flat-square&logo=pandas&logoColor=ffffff" height="26" alt="Pandas" />
-<img src="https://img.shields.io/badge/NUMPY-1f1f1f?style=flat-square&logo=numpy&logoColor=ffffff" height="26" alt="NumPy" />
-<img src="https://img.shields.io/badge/LANGCHAIN-1f1f1f?style=flat-square&logo=langchain&logoColor=ffffff" height="26" alt="LangChain" />
-<img src="https://img.shields.io/badge/LANGGRAPH-1f1f1f?style=flat-square" height="26" alt="LangGraph" />
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=ffffff" height="26" alt="Python" />
+<img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=flat-square&logo=pytorch&logoColor=ffffff" height="26" alt="PyTorch" />
+<img src="https://img.shields.io/badge/TENSORFLOW-EA580C?style=flat-square&logo=tensorflow&logoColor=ffffff" height="26" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/SCIKIT--LEARN-D97706?style=flat-square&logo=scikitlearn&logoColor=ffffff" height="26" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/PANDAS-150458?style=flat-square&logo=pandas&logoColor=ffffff" height="26" alt="Pandas" />
+<img src="https://img.shields.io/badge/NUMPY-013243?style=flat-square&logo=numpy&logoColor=ffffff" height="26" alt="NumPy" />
+<img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=flat-square&logo=langchain&logoColor=ffffff" height="26" alt="LangChain" />
+<img src="https://img.shields.io/badge/LANGGRAPH-2B5B4F?style=flat-square" height="26" alt="LangGraph" />
 <img src="assets/badges/openai.svg" height="26" alt="OpenAI" />
-<img src="https://img.shields.io/badge/ANTHROPIC-1f1f1f?style=flat-square&logo=anthropic&logoColor=ffffff" height="26" alt="Anthropic" />
-<img src="https://img.shields.io/badge/RAG-1f1f1f?style=flat-square" height="26" alt="Retrieval-augmented generation" />
+<img src="https://img.shields.io/badge/ANTHROPIC-CC785C?style=flat-square&logo=anthropic&logoColor=ffffff" height="26" alt="Anthropic" />
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" height="26" alt="Retrieval-augmented generation" />
 </p>
 
 <p>
 <strong>CLOUD AND INFRASTRUCTURE</strong><br /><br />
-<img src="https://img.shields.io/badge/DOCKER-1f1f1f?style=flat-square&logo=docker&logoColor=ffffff" height="26" alt="Docker" />
-<img src="https://img.shields.io/badge/KUBERNETES-1f1f1f?style=flat-square&logo=kubernetes&logoColor=ffffff" height="26" alt="Kubernetes" />
-<img src="https://img.shields.io/badge/TERRAFORM-1f1f1f?style=flat-square&logo=terraform&logoColor=ffffff" height="26" alt="Terraform" />
-<img src="https://img.shields.io/badge/POSTGRESQL-1f1f1f?style=flat-square&logo=postgresql&logoColor=ffffff" height="26" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/SUPABASE-1f1f1f?style=flat-square&logo=supabase&logoColor=ffffff" height="26" alt="Supabase" />
-<img src="https://img.shields.io/badge/REDIS-1f1f1f?style=flat-square&logo=redis&logoColor=ffffff" height="26" alt="Redis" />
+<img src="https://img.shields.io/badge/DOCKER-2496ED?style=flat-square&logo=docker&logoColor=ffffff" height="26" alt="Docker" />
+<img src="https://img.shields.io/badge/KUBERNETES-326CE5?style=flat-square&logo=kubernetes&logoColor=ffffff" height="26" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/TERRAFORM-7B42BC?style=flat-square&logo=terraform&logoColor=ffffff" height="26" alt="Terraform" />
+<img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=ffffff" height="26" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/SUPABASE-249361?style=flat-square&logo=supabase&logoColor=ffffff" height="26" alt="Supabase" />
+<img src="https://img.shields.io/badge/REDIS-DC382D?style=flat-square&logo=redis&logoColor=ffffff" height="26" alt="Redis" />
 <img src="assets/badges/aws.svg" height="26" alt="AWS" />
-<img src="https://img.shields.io/badge/VERCEL-1f1f1f?style=flat-square&logo=vercel&logoColor=ffffff" height="26" alt="Vercel" />
-<img src="https://img.shields.io/badge/GIT-1f1f1f?style=flat-square&logo=git&logoColor=ffffff" height="26" alt="Git" />
-<img src="https://img.shields.io/badge/GITHUB_ACTIONS-1f1f1f?style=flat-square&logo=githubactions&logoColor=ffffff" height="26" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/VERCEL-000000?style=flat-square&logo=vercel&logoColor=ffffff" height="26" alt="Vercel" />
+<img src="https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=ffffff" height="26" alt="Git" />
+<img src="https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=flat-square&logo=githubactions&logoColor=ffffff" height="26" alt="GitHub Actions" />
 </p>
 
 <p>
 <strong>QUANT AND ECONOMETRICS</strong><br /><br />
-<img src="https://img.shields.io/badge/JUPYTER-1f1f1f?style=flat-square&logo=jupyter&logoColor=ffffff" height="26" alt="Jupyter" />
-<img src="https://img.shields.io/badge/PYTHON-1f1f1f?style=flat-square&logo=python&logoColor=ffffff" height="26" alt="Python" />
-<img src="https://img.shields.io/badge/GIT-1f1f1f?style=flat-square&logo=git&logoColor=ffffff" height="26" alt="Git" />
+<img src="https://img.shields.io/badge/JUPYTER-F37626?style=flat-square&logo=jupyter&logoColor=ffffff" height="26" alt="Jupyter" />
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=ffffff" height="26" alt="Python" />
+<img src="https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=ffffff" height="26" alt="Git" />
 <br /><br />
 <sub>MSc Financial Engineering (WQU) · Time series · ARIMA · Regression · Stochastic processes</sub>
 </p>
@@ -213,15 +219,15 @@ Send the page list or a small task, and I will return a clear scope and a fixed 
 <table border="0" cellspacing="0" cellpadding="10">
 <tr>
 <td width="50%" align="center" valign="middle">
-  <img src="https://github-readme-stats.vercel.app/api?username=joshua-onyekachukwu&show_icons=true&hide_border=true&border_radius=10&ring_color=ffffff&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff" width="100%" alt="GitHub stats: stars, commits, pull requests and issues" />
+  <img src="https://github-readme-stats.vercel.app/api?username=joshua-onyekachukwu&show_icons=true&hide_border=true&border_radius=10&ring_color=1d6af5&bg_color=0d0d0d&title_color=1d6af5&text_color=a3a3a3&icon_color=d99a2b" width="100%" alt="GitHub stats: stars, commits, pull requests and issues" />
 </td>
 <td width="50%" align="center" valign="middle">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshua-onyekachukwu&layout=compact&hide_border=true&langs_count=8&card_width=467&border_radius=10&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3" width="100%" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshua-onyekachukwu&layout=compact&hide_border=true&langs_count=8&card_width=467&border_radius=10&bg_color=0d0d0d&title_color=d99a2b&text_color=a3a3a3" width="100%" alt="Most used languages" />
 </td>
 </tr>
 </table>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=joshua-onyekachukwu&hide_border=true&background=0A0A0A&stroke=262626&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A3A3A3&sideLabels=A3A3A3&dates=737373&border_radius=10" width="58%" alt="Contribution streak: total contributions, current streak and longest streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=joshua-onyekachukwu&hide_border=true&background=0D0D0D&stroke=1d6af5&ring=1d6af5&fire=d99a2b&currStreakNum=F5F5F5&sideNums=F5F5F5&currStreakLabel=A3A3A3&sideLabels=A3A3A3&dates=A3A3A3&border_radius=10" width="58%" alt="Contribution streak: total contributions, current streak and longest streak" />
 
 <br /><br />
 
@@ -258,10 +264,10 @@ Last updated: Sunday, December 20th, 2026, 3:42:54 PM
 
 <p align="center">
 <a href="https://linkedin.com/in/onyekachukwu-joshua" target="_blank"><img src="assets/badges/linkedin-connect.svg" alt="LinkedIn" /></a>
-<a href="https://www.joshuaonyekachukwu.pro" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-joshuaonyekachukwu.pro-262626?style=for-the-badge&labelColor=000000&logo=vercel&logoColor=ffffff" alt="Portfolio" /></a>
-<a href="https://capital-os-nine.vercel.app" target="_blank"><img src="https://img.shields.io/badge/CAPITAL_OS-Live-262626?style=for-the-badge&labelColor=000000&logo=vercel&logoColor=ffffff" alt="Capital OS live demo" /></a>
-<a href="https://medium.com/@semekjoshua" target="_blank"><img src="https://img.shields.io/badge/MEDIUM-Writing-262626?style=for-the-badge&labelColor=000000&logo=medium&logoColor=ffffff" alt="Medium" /></a>
-<a href="mailto:onyekachukwujoshua39@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Direct-262626?style=for-the-badge&labelColor=000000&logo=gmail&logoColor=ffffff" alt="Email" /></a>
+<a href="https://www.joshuaonyekachukwu.pro" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-joshuaonyekachukwu.pro-1d6af5?style=for-the-badge&labelColor=0d0d0d&logo=vercel&logoColor=ffffff" alt="Portfolio" /></a>
+<a href="https://capital-os-nine.vercel.app" target="_blank"><img src="https://img.shields.io/badge/CAPITAL_OS-Live-1d6af5?style=for-the-badge&labelColor=0d0d0d&logo=vercel&logoColor=ffffff" alt="Capital OS live demo" /></a>
+<a href="https://medium.com/@semekjoshua" target="_blank"><img src="https://img.shields.io/badge/MEDIUM-Writing-d99a2b?style=for-the-badge&labelColor=0d0d0d&logo=medium&logoColor=ffffff" alt="Medium" /></a>
+<a href="mailto:onyekachukwujoshua39@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Direct-d99a2b?style=for-the-badge&labelColor=0d0d0d&logo=gmail&logoColor=ffffff" alt="Email" /></a>
 </p>
 
 <p align="center">
