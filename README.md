@@ -1,19 +1,23 @@
 <!--
-  Joshua Onyekachukwu - GitHub Profile README
-  To use: copy this file's contents into the README.md of your
-  profile repo (joshua-onyekachukwu/joshua-onyekachukwu), preview, and save.
-  Stats cards render live after you push - no config needed.
+  Joshua Onyekachukwu - GitHub Profile README (DRAFT v2)
+  Changes vs live version:
+    - Capital OS featured as flagship (was missing entirely)
+    - 16VC WF26 fellowship + MScFE (WQU) credentials added
+    - Positioning updated to current focus
+    - Recent Activity "undefined commit(s)" bug fixed in .github/recent-activity.config.yml
 -->
 
 <div align="center">
 
 # Joshua Onyekachukwu
 
-### Founder · Software Engineer · Systems Architect
+### Founder, Capital OS · 16VC Winter Fellow (WF26) · Software Engineer · MScFE Candidate
 
-> Architecting resilient, revenue-generating systems at the intersection of software engineering, financial infrastructure, and long-term business durability.
+> Building AI-powered fundraising infrastructure - and the systems that make it durable.
 
 <!-- Status + links -->
+[![Capital OS — Live](https://img.shields.io/badge/Capital_OS-Live_Demo-0d0d0d?style=flat-square&logo=vercel&logoColor=ffffff&color=1d6af5)](https://capital-os-nine.vercel.app)
+[![16VC WF26](https://img.shields.io/badge/16VC-Winter_Fellowship_WF26-0d0d0d?style=flat-square&color=d99a2b)](https://www.linkedin.com/in/onyekachukwu-joshua)
 [![Profile Views](https://komarev.com/ghpvc/?username=joshua-onyekachukwu&color=1d6af5&style=flat-square)](https://github.com/joshua-onyekachukwu)
 [![Open to Work](https://img.shields.io/badge/Open_to_Senior_Roles-Remote_%C2%B7_US_Relocation-0d0d0d?style=flat-square&color=d99a2b)](https://www.joshuaonyekachukwu.pro)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d0d0d?style=flat-square&logo=linkedin&logoColor=ffffff&color=1d6af5)](https://linkedin.com/in/onyekachukwu-joshua)
@@ -25,13 +29,49 @@
 
 ---
 
+## Featured
+
+### Capital OS — AI-Powered Fundraising Operating System
+
+The system I am building right now. Capital OS gives startup founders a single
+operating layer for the entire raise: discovering relevant investors, scoring
+fit with written explanations, drafting personalized outreach, sending
+compliantly, and managing the pipeline to close.
+
+| | |
+|---|---|
+| **Live product** | [capital-os-nine.vercel.app](https://capital-os-nine.vercel.app) |
+| **Investor database** | 24,379 records - SEC 13F / Form D / IAPD filings + curated imports |
+| **Fit engine** | Deterministic 7-factor scoring, explanation per factor |
+| **Pipeline** | 11-stage fundraising CRM with campaigns, sequences, analytics |
+| **Outreach** | AI-drafted, investor-specific emails - Gmail / Graph / SMTP, CAN-SPAM compliant, open/click tracking |
+| **Billing** | Credit-based plans with Stripe checkout |
+| **Stack** | Next.js 16 · React 19 · TypeScript · Supabase (Postgres + RLS) · NVIDIA NIM · Vercel |
+| **Quality** | 0 type errors · 341 passing tests · production build green |
+
+*Private codebase - the product is the proof.*
+
+---
+
 ## Who I Am
 
-I build **production-grade systems** designed to hold under scale, complexity, and real-world operational pressure. My work centers on transforming fragmented workflows into structured, defensible infrastructure that compounds over time.
+I build **production-grade systems** designed to hold under scale, complexity,
+and real-world operational pressure. My work sits where deep technical
+architecture meets business leverage - engineering not just for functionality,
+but for durability, trust, and sustained advantage.
 
-As founder and engineer behind **IBIAS**, **TAXwise**, and the behavioral commitment platform **Lockedin**, I design platforms that convert messy operational and financial data into clear strategic visibility. I operate where deep technical architecture meets business leverage - engineering not just for functionality, but for durability, trust, and sustained advantage.
+Currently I am founder of **Capital OS** (selected for the **16VC Winter
+Fellowship WF26**), and I am completing an **MSc in Financial Engineering at
+WorldQuant University** - which is why my recent work leans hard into
+financial data, econometrics, and decision systems.
 
-Based in Abuja, Nigeria · Available for remote engagements and advisory across **fintech, AI systems, and vertical SaaS**.
+Earlier systems I designed and shipped include **IBIAS** (decision
+intelligence), **TAXwise** (Nigerian tax compliance infrastructure), and
+**Lockedin** (a behavioral commitment platform where users stake money on
+goals).
+
+Based in Abuja, Nigeria · Available for remote engagements and advisory across
+**fintech, AI systems, and vertical SaaS**.
 
 ---
 
@@ -51,6 +91,7 @@ Based in Abuja, Nigeria · Available for remote engagements and advisory across 
 
 | Project | Description | Repo |
 |---|---|---|
+| **Capital OS** | AI-powered fundraising OS - investor discovery, fit scoring, outreach, pipeline | [Live demo](https://capital-os-nine.vercel.app) |
 | **IBIAS** | Decision intelligence platform - converts operational data into strategic clarity | [ibias](https://github.com/Joshua-Onyekachukwu/ibias) [![Stars](https://img.shields.io/github/stars/Joshua-Onyekachukwu/ibias?style=flat-square&label=stars&color=1d6af5)](https://github.com/Joshua-Onyekachukwu/ibias/stargazers) [![Forks](https://img.shields.io/github/forks/Joshua-Onyekachukwu/ibias?style=flat-square&label=forks&color=d99a2b)](https://github.com/Joshua-Onyekachukwu/ibias/forks) |
 | **TAXwise** | Financial compliance infrastructure for the Nigerian market | [TaxWise](https://github.com/Joshua-Onyekachukwu/TaxWise) [![Stars](https://img.shields.io/github/stars/Joshua-Onyekachukwu/TaxWise?style=flat-square&label=stars&color=1d6af5)](https://github.com/Joshua-Onyekachukwu/TaxWise/stargazers) [![Forks](https://img.shields.io/github/forks/Joshua-Onyekachukwu/TaxWise?style=flat-square&label=forks&color=d99a2b)](https://github.com/Joshua-Onyekachukwu/TaxWise/forks) |
 | **Lockedin** | Behavioral commitment platform - users stake money on personal goals | [lockedin](https://github.com/Joshua-Onyekachukwu/lockedin) [![Stars](https://img.shields.io/github/stars/Joshua-Onyekachukwu/lockedin?style=flat-square&label=stars&color=1d6af5)](https://github.com/Joshua-Onyekachukwu/lockedin/stargazers) [![Forks](https://img.shields.io/github/forks/Joshua-Onyekachukwu/lockedin?style=flat-square&label=forks&color=d99a2b)](https://github.com/Joshua-Onyekachukwu/lockedin/forks) |
@@ -134,14 +175,23 @@ All built on **WordPress + Elementor** for SMBs and startups.
   <sub>Docker · Kubernetes · Terraform · Redis · MongoDB · Vercel · Git · CI/CD</sub>
 </p>
 
+## Quant & Econometrics
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,jupyter,git" alt="Quant stack icons" />
+  <br />
+  <sub>MSc Financial Engineering (WQU) · Time Series · ARIMA · Regression · Stochastic Processes · Python</sub>
+</p>
+
 ---
 
 ## Current Focus
 
+- **Capital OS** - scaling the investor database, evidence enrichment, and the outreach engine
+- Completing **MScFE at WorldQuant University** - financial econometrics and time-series systems
 - Designing decision-native financial infrastructure
 - Engineering high-trust compliance systems
 - Building vertically integrated SaaS platforms
-- Scaling architecture for long-term operational resilience
 - Open to senior full-stack, AI engineering, and advisory engagements
 
 ---
@@ -178,20 +228,9 @@ All built on **WordPress + Elementor** for SMBs and startups.
 ## Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. Pushed undefined commit(s) to [Joshua-Onyekachukwu/oddly](https://github.com/Joshua-Onyekachukwu/oddly)<br>
-2. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-3. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-4. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-5. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-6. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-7. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-8. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-9. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-10. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: Sunday, December 20th, 2026, 12:47:35 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ---
@@ -204,6 +243,9 @@ Last updated: Sunday, December 20th, 2026, 12:47:35 PM
 </a>
 <a href="https://www.joshuaonyekachukwu.pro" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-joshuaonyekachukwu.pro-1d6af5?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://capital-os-nine.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Capital_OS-Live-0d0d0d?style=for-the-badge&logo=vercel&logoColor=white&color=1d6af5" />
 </a>
 <a href="https://medium.com/@semekjoshua" target="_blank">
   <img src="https://img.shields.io/badge/Medium-Writings-d99a2b?style=for-the-badge&logo=medium&logoColor=white" />
