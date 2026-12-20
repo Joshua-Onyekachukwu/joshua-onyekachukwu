@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="26" viewBox="0 0 70 26" role="img" aria-label="AWS">
+  <rect width="70" height="26" rx="3" fill="#1f1f1f"/>
+  <svg x="9" y="5" width="16" height="16" viewBox="0 0 32 32" fill="#ffffff"><path fill="#ffffff" d="M15.63 31.388l-7.135-2.56V18.373l7.135 2.43zm1.3 0l7.135-2.56V18.373l-7.135 2.432zm-7.7-13.8l7.2-2.033 6.696 2.16-6.696 2.273zm-2.092-.8L0 14.22V3.75l7.135 2.43zm1.307 0l7.135-2.56V3.75L8.443 6.192zm-7.7-13.8l7.2-2.043 6.696 2.16-6.696 2.273zm23.052 13.8l-7.135-2.56V3.75l7.135 2.43zm1.3 0l7.135-2.56V3.75l-7.135 2.43zm-7.7-13.8l7.2-2.033 6.696 2.16-6.696 2.273z"  fill-rule="evenodd"/></svg>
+  <text x="32" y="17.6" font-family="Verdana, Geneva, 'DejaVu Sans', sans-serif" font-size="12.4" font-weight="700" letter-spacing="0.7" fill="#ffffff">AWS</text>
+</svg>
