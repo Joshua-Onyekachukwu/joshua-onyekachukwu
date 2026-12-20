@@ -1,28 +1,26 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Joshua Onyekachukwu, senior WordPress and frontend engineer, founder of Capital OS" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1600&color=1D6AF5&center=true&vCenter=true&width=740&lines=Senior+WordPress+and+Frontend+Engineer;React+%26+Next.js+with+TypeScript+and+AI;Founder+of+Capital+OS+%C2%B7+16VC+WF26+Fellow;Open+to+contract+roles+and+paid+trial+tasks" alt="Senior WordPress and frontend engineer. React and Next.js with TypeScript and AI. Founder of Capital OS. Open to contract roles." />
+<img src="assets/hero-banner.svg" alt="Joshua Onyekachukwu, senior WordPress and frontend engineer, founder of Capital OS" width="100%" />
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-joshuaonyekachukwu.pro-1d6af5?style=flat-square&logo=vercel&logoColor=ffffff)](https://www.joshuaonyekachukwu.pro)
-[![CV](https://img.shields.io/badge/CV-Download-d99a2b?style=flat-square&logo=adobeacrobatreader&logoColor=ffffff)](https://www.joshuaonyekachukwu.pro/cv/Joshua_Onyekachukwu_CV.pdf)
-[![Email](https://img.shields.io/badge/Email-onyekachukwujoshua39%40gmail.com-d99a2b?style=flat-square&logo=gmail&logoColor=ffffff)](mailto:onyekachukwujoshua39@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1d6af5?style=flat-square&logo=linkedin&logoColor=ffffff)](https://linkedin.com/in/onyekachukwu-joshua)
-[![Medium](https://img.shields.io/badge/Medium-Writing-d99a2b?style=flat-square&logo=medium&logoColor=ffffff)](https://medium.com/@semekjoshua)
-[![Capital OS](https://img.shields.io/badge/Capital_OS-Live-1d6af5?style=flat-square&logo=vercel&logoColor=ffffff)](https://capital-os-nine.vercel.app)
-![Profile views](https://komarev.com/ghpvc/?username=joshua-onyekachukwu&color=1d6af5&style=flat-square)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-joshuaonyekachukwu.pro-262626?style=flat-square&labelColor=000000&logo=vercel&logoColor=ffffff)](https://www.joshuaonyekachukwu.pro)
+[![CV](assets/badges/cv.svg)](https://www.joshuaonyekachukwu.pro/cv/Joshua_Onyekachukwu_CV.pdf)
+[![Email](https://img.shields.io/badge/EMAIL-onyekachukwujoshua39%40gmail.com-262626?style=flat-square&labelColor=000000&logo=gmail&logoColor=ffffff)](mailto:onyekachukwujoshua39@gmail.com)
+[![LinkedIn](assets/badges/linkedin.svg)](https://linkedin.com/in/onyekachukwu-joshua)
+[![Medium](https://img.shields.io/badge/MEDIUM-Writing-262626?style=flat-square&labelColor=000000&logo=medium&logoColor=ffffff)](https://medium.com/@semekjoshua)
+[![Capital OS](https://img.shields.io/badge/CAPITAL_OS-Live-262626?style=flat-square&labelColor=000000&logo=vercel&logoColor=ffffff)](https://capital-os-nine.vercel.app)
+![Profile views](https://komarev.com/ghpvc/?username=joshua-onyekachukwu&color=3f3f46&style=flat-square&label=PROFILE+VIEWS)
 
 <br />
 
-<a href="#about">About</a> · <a href="#what-i-build">What I build</a> · <a href="#live-work">Live work</a> · <a href="#wordpress-and-client-work">Client work</a> · <a href="#work-with-me">Work with me</a> · <a href="#stack">Stack</a> · <a href="#writing">Writing</a> · <a href="#github-activity">Activity</a> · <a href="#connect">Connect</a>
+<a href="#about">ABOUT</a> · <a href="#what-i-build">WHAT I BUILD</a> · <a href="#featured-project">FEATURED PROJECT</a> · <a href="#live-work">LIVE WORK</a> · <a href="#wordpress-and-client-work">CLIENT WORK</a> · <a href="#work-with-me">WORK WITH ME</a> · <a href="#stack">STACK</a> · <a href="#writing">WRITING</a> · <a href="#how-i-work">HOW I WORK</a> · <a href="#github-activity">ACTIVITY</a> · <a href="#recent-activity">RECENT</a> · <a href="#connect">CONNECT</a>
 
 </div>
 
 ---
 
-## About
+## ABOUT
 
 I am a senior WordPress and frontend engineer, and the founder of **Capital OS**, selected for the **16VC Winter Fellowship WF26**.
 
@@ -34,7 +32,7 @@ Currently I am building Capital OS, completing an MSc in Financial Engineering a
 
 ---
 
-## What I build
+## WHAT I BUILD
 
 | Focus | What you get |
 |---|---|
@@ -44,9 +42,9 @@ Currently I am building Capital OS, completing an MSc in Financial Engineering a
 
 ---
 
-## Featured project
+## FEATURED PROJECT
 
-### Capital OS: AI-powered fundraising operating system
+### CAPITAL OS: AI-POWERED FUNDRAISING OPERATING SYSTEM
 
 The system I am building right now. Capital OS gives startup founders one operating layer for the whole raise: finding relevant investors, scoring fit with written reasons, drafting personal outreach, sending it compliantly, and managing the pipeline to close.
 
@@ -65,7 +63,7 @@ The system I am building right now. Capital OS gives startup founders one operat
 
 ---
 
-## Live work
+## LIVE WORK
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
@@ -77,7 +75,7 @@ The system I am building right now. Capital OS gives startup founders one operat
 | **Atomity** | Kubernetes cost explorer with drill-down across clusters, namespaces and pods | TypeScript, Next.js, charts | [Live](https://atomity-cloud-cost.vercel.app/) · [Code](https://github.com/Joshua-Onyekachukwu/atomity-cloud-cost) |
 
 <details>
-<summary><strong>More projects and open source</strong></summary>
+<summary><strong>MORE PROJECTS AND OPEN SOURCE</strong></summary>
 
 <br />
 
@@ -94,7 +92,7 @@ The system I am building right now. Capital OS gives startup founders one operat
 
 ---
 
-## WordPress and client work
+## WORDPRESS AND CLIENT WORK
 
 Live sites built with WordPress, Elementor, WooCommerce, ACF and custom PHP.
 
@@ -109,7 +107,7 @@ Live sites built with WordPress, Elementor, WooCommerce, ACF and custom PHP.
 
 ---
 
-## Work with me
+## WORK WITH ME
 
 - **WordPress and WooCommerce builds.** Elementor, custom PHP, ACF content models, migrations, speed work and handover.
 - **Frontend and product work.** React, Next.js and TypeScript.
@@ -119,46 +117,76 @@ Live sites built with WordPress, Elementor, WooCommerce, ACF and custom PHP.
 Send the page list or a small task, and I will return a clear scope and a fixed price or rate.
 
 <p>
-<a href="mailto:onyekachukwujoshua39@gmail.com"><img src="https://img.shields.io/badge/Email_me-Start_a_conversation-d99a2b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Joshua" /></a>
-<a href="https://www.joshuaonyekachukwu.pro"><img src="https://img.shields.io/badge/Portfolio-See_the_work-1d6af5?style=for-the-badge&logo=vercel&logoColor=white" alt="Open the portfolio" /></a>
-<a href="https://www.joshuaonyekachukwu.pro/cv/Joshua_Onyekachukwu_CV.pdf"><img src="https://img.shields.io/badge/CV-Download-0d0d0d?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download the CV" /></a>
+<a href="mailto:onyekachukwujoshua39@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-Start_a_conversation-262626?style=for-the-badge&labelColor=000000&logo=gmail&logoColor=ffffff" alt="Email Joshua" /></a>
+<a href="https://www.joshuaonyekachukwu.pro"><img src="https://img.shields.io/badge/PORTFOLIO-See_the_work-262626?style=for-the-badge&labelColor=000000&logo=vercel&logoColor=ffffff" alt="Open the portfolio" /></a>
+<a href="https://www.joshuaonyekachukwu.pro/cv/Joshua_Onyekachukwu_CV.pdf"><img src="assets/badges/cv-download.svg" alt="Download the CV" /></a>
 </p>
 
 ---
 
-## Stack
+## STACK
 
-<p align="center">
-  <strong>WordPress and frontend</strong><br /><br />
-  <img src="https://skillicons.dev/icons?i=wordpress,woocommerce,elementor,php,react,nextjs,ts,nodejs&theme=dark" alt="WordPress, WooCommerce, Elementor, PHP, React, Next.js, TypeScript, Node.js" />
-  <br />
-  <sub>WordPress · WooCommerce · Elementor · PHP · ACF · React · Next.js · TypeScript · Node.js · Tailwind CSS</sub>
+<div align="center">
+
+<p><sub>TOOLS I USE IN PRODUCTION</sub></p>
+
+<p>
+<strong>WORDPRESS AND FRONTEND</strong><br /><br />
+<img src="https://img.shields.io/badge/WORDPRESS-1f1f1f?style=flat-square&logo=wordpress&logoColor=ffffff" height="26" alt="WordPress" />
+<img src="https://img.shields.io/badge/WOOCOMMERCE-1f1f1f?style=flat-square&logo=woocommerce&logoColor=ffffff" height="26" alt="WooCommerce" />
+<img src="https://img.shields.io/badge/ELEMENTOR-1f1f1f?style=flat-square&logo=elementor&logoColor=ffffff" height="26" alt="Elementor" />
+<img src="https://img.shields.io/badge/PHP-1f1f1f?style=flat-square&logo=php&logoColor=ffffff" height="26" alt="PHP" />
+<img src="https://img.shields.io/badge/ACF-1f1f1f?style=flat-square" height="26" alt="Advanced Custom Fields" />
+<img src="https://img.shields.io/badge/REACT-1f1f1f?style=flat-square&logo=react&logoColor=ffffff" height="26" alt="React" />
+<img src="https://img.shields.io/badge/NEXT.JS-1f1f1f?style=flat-square&logo=nextdotjs&logoColor=ffffff" height="26" alt="Next.js" />
+<img src="https://img.shields.io/badge/TYPESCRIPT-1f1f1f?style=flat-square&logo=typescript&logoColor=ffffff" height="26" alt="TypeScript" />
+<img src="https://img.shields.io/badge/NODE.JS-1f1f1f?style=flat-square&logo=nodedotjs&logoColor=ffffff" height="26" alt="Node.js" />
+<img src="https://img.shields.io/badge/TAILWIND_CSS-1f1f1f?style=flat-square&logo=tailwindcss&logoColor=ffffff" height="26" alt="Tailwind CSS" />
 </p>
 
-<p align="center">
-  <strong>AI and data</strong><br /><br />
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,pandas,numpy,langchain,openai&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, Pandas, NumPy, LangChain, OpenAI" />
-  <br />
-  <sub>Python · PyTorch · TensorFlow · scikit-learn · Pandas · NumPy · LangChain · LangGraph · OpenAI API · Anthropic API · RAG</sub>
+<p>
+<strong>AI AND DATA</strong><br /><br />
+<img src="https://img.shields.io/badge/PYTHON-1f1f1f?style=flat-square&logo=python&logoColor=ffffff" height="26" alt="Python" />
+<img src="https://img.shields.io/badge/PYTORCH-1f1f1f?style=flat-square&logo=pytorch&logoColor=ffffff" height="26" alt="PyTorch" />
+<img src="https://img.shields.io/badge/TENSORFLOW-1f1f1f?style=flat-square&logo=tensorflow&logoColor=ffffff" height="26" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/SCIKIT--LEARN-1f1f1f?style=flat-square&logo=scikitlearn&logoColor=ffffff" height="26" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/PANDAS-1f1f1f?style=flat-square&logo=pandas&logoColor=ffffff" height="26" alt="Pandas" />
+<img src="https://img.shields.io/badge/NUMPY-1f1f1f?style=flat-square&logo=numpy&logoColor=ffffff" height="26" alt="NumPy" />
+<img src="https://img.shields.io/badge/LANGCHAIN-1f1f1f?style=flat-square&logo=langchain&logoColor=ffffff" height="26" alt="LangChain" />
+<img src="https://img.shields.io/badge/LANGGRAPH-1f1f1f?style=flat-square" height="26" alt="LangGraph" />
+<img src="assets/badges/openai.svg" height="26" alt="OpenAI" />
+<img src="https://img.shields.io/badge/ANTHROPIC-1f1f1f?style=flat-square&logo=anthropic&logoColor=ffffff" height="26" alt="Anthropic" />
+<img src="https://img.shields.io/badge/RAG-1f1f1f?style=flat-square" height="26" alt="Retrieval-augmented generation" />
 </p>
 
-<p align="center">
-  <strong>Cloud and infrastructure</strong><br /><br />
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,redis,postgres,supabase,aws,vercel&theme=dark" alt="Docker, Kubernetes, Terraform, Redis, PostgreSQL, Supabase, AWS, Vercel" />
-  <br />
-  <sub>Docker · Kubernetes · Terraform · PostgreSQL · Supabase · Redis · AWS · Vercel · Git · CI/CD</sub>
+<p>
+<strong>CLOUD AND INFRASTRUCTURE</strong><br /><br />
+<img src="https://img.shields.io/badge/DOCKER-1f1f1f?style=flat-square&logo=docker&logoColor=ffffff" height="26" alt="Docker" />
+<img src="https://img.shields.io/badge/KUBERNETES-1f1f1f?style=flat-square&logo=kubernetes&logoColor=ffffff" height="26" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/TERRAFORM-1f1f1f?style=flat-square&logo=terraform&logoColor=ffffff" height="26" alt="Terraform" />
+<img src="https://img.shields.io/badge/POSTGRESQL-1f1f1f?style=flat-square&logo=postgresql&logoColor=ffffff" height="26" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/SUPABASE-1f1f1f?style=flat-square&logo=supabase&logoColor=ffffff" height="26" alt="Supabase" />
+<img src="https://img.shields.io/badge/REDIS-1f1f1f?style=flat-square&logo=redis&logoColor=ffffff" height="26" alt="Redis" />
+<img src="assets/badges/aws.svg" height="26" alt="AWS" />
+<img src="https://img.shields.io/badge/VERCEL-1f1f1f?style=flat-square&logo=vercel&logoColor=ffffff" height="26" alt="Vercel" />
+<img src="https://img.shields.io/badge/GIT-1f1f1f?style=flat-square&logo=git&logoColor=ffffff" height="26" alt="Git" />
+<img src="https://img.shields.io/badge/GITHUB_ACTIONS-1f1f1f?style=flat-square&logo=githubactions&logoColor=ffffff" height="26" alt="GitHub Actions" />
 </p>
 
-<p align="center">
-  <strong>Quant and econometrics</strong><br /><br />
-  <img src="https://skillicons.dev/icons?i=python,jupyter,git&theme=dark" alt="Python, Jupyter, Git" />
-  <br />
-  <sub>MSc Financial Engineering (WQU) · Time series · ARIMA · Regression · Stochastic processes · Python</sub>
+<p>
+<strong>QUANT AND ECONOMETRICS</strong><br /><br />
+<img src="https://img.shields.io/badge/JUPYTER-1f1f1f?style=flat-square&logo=jupyter&logoColor=ffffff" height="26" alt="Jupyter" />
+<img src="https://img.shields.io/badge/PYTHON-1f1f1f?style=flat-square&logo=python&logoColor=ffffff" height="26" alt="Python" />
+<img src="https://img.shields.io/badge/GIT-1f1f1f?style=flat-square&logo=git&logoColor=ffffff" height="26" alt="Git" />
+<br /><br />
+<sub>MSc Financial Engineering (WQU) · Time series · ARIMA · Regression · Stochastic processes</sub>
 </p>
+
+</div>
 
 ---
 
-## Writing
+## WRITING
 
 - [Why your React app feels slow, and how to fix it](https://medium.com/@semekjoshua/why-your-react-app-feels-slow-and-how-to-fix-it-4137831330b5)
 - [Building RAG pipelines that actually work in production](https://medium.com/@semekjoshua/building-rag-pipelines-that-actually-work-in-production-ca8fce4d423e)
@@ -167,7 +195,7 @@ Send the page list or a small task, and I will return a clear scope and a fixed 
 
 ---
 
-## How I work
+## HOW I WORK
 
 | Principle | In practice |
 |---|---|
@@ -178,75 +206,55 @@ Send the page list or a small task, and I will return a clear scope and a fixed 
 
 ---
 
-## GitHub activity
+## GITHUB ACTIVITY
 
 <div align="center">
 
-<table border="0" cellspacing="0" cellpadding="8" style="border-collapse: collapse;">
+<table border="0" cellspacing="0" cellpadding="10">
 <tr>
-<td>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joshua-onyekachukwu&theme=github_dark" height="160" alt="GitHub stats" />
+<td width="50%" align="center" valign="middle">
+  <img src="https://github-readme-stats.vercel.app/api?username=joshua-onyekachukwu&show_icons=true&hide_border=true&border_radius=10&ring_color=ffffff&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff" width="100%" alt="GitHub stats: stars, commits, pull requests and issues" />
 </td>
-<td>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=joshua-onyekachukwu&hide_border=true&background=0d0d0d&stroke=1d6af5&ring=1d6af5&fire=d99a2b&currStreakNum=f5f5f5&sideNums=f5f5f5&currStreakLabel=a0a0a0&sideLabels=a0a0a0&dates=a0a0a0&border_radius=10" height="160" alt="GitHub streak" />
-</td>
-</tr>
-<tr>
-<td>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joshua-onyekachukwu&theme=github_dark" alt="Repositories per language" />
-</td>
-<td>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshua-onyekachukwu&layout=compact&bg_color=0d0d0d&title_color=1d6af5&text_color=a0a0a0&border_color=1d6af5&hide_border=false&border_radius=10" height="160" alt="Top languages" />
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joshua-onyekachukwu&theme=github_dark" alt="Profile summary" />
+<td width="50%" align="center" valign="middle">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshua-onyekachukwu&layout=compact&hide_border=true&langs_count=8&card_width=467&border_radius=10&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3" width="100%" alt="Most used languages" />
 </td>
 </tr>
 </table>
 
-<p><em>Contribution snake, refreshed every day</em></p>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=joshua-onyekachukwu&hide_border=true&background=0A0A0A&stroke=262626&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A3A3A3&sideLabels=A3A3A3&dates=737373&border_radius=10" width="58%" alt="Contribution streak: total contributions, current streak and longest streak" />
+
+<br /><br />
+
+<p><em>CONTRIBUTION SNAKE, REFRESHED EVERY DAY</em></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joshua-Onyekachukwu/joshua-onyekachukwu/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Joshua-Onyekachukwu/joshua-onyekachukwu/output/snake.svg" />
-  <img alt="Animated snake that moves through my GitHub contribution graph" src="https://raw.githubusercontent.com/Joshua-Onyekachukwu/joshua-onyekachukwu/output/snake.svg" width="100%" />
+  <img alt="Animated snake that moves through my GitHub contribution graph" src="https://raw.githubusercontent.com/Joshua-Onyekachukwu/joshua-onyekachukwu/output/snake-dark.svg" width="100%" />
 </picture>
 
 </div>
 
 ---
 
-## Recent activity
+## RECENT ACTIVITY
 
 <!--RECENT_ACTIVITY:start-->
-1. Pushed undefined commit(s) to [Joshua-Onyekachukwu/oddly](https://github.com/Joshua-Onyekachukwu/oddly)<br>
-2. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-3. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-4. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-5. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-6. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-7. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-8. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-9. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
-10. Pushed undefined commit(s) to [Joshua-Onyekachukwu/persona](https://github.com/Joshua-Onyekachukwu/persona)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: Sunday, December 20th, 2026, 3:24:19 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ---
 
-## Connect
+## CONNECT
 
 <p align="center">
-<a href="https://linkedin.com/in/onyekachukwu-joshua" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-1d6af5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.joshuaonyekachukwu.pro" target="_blank"><img src="https://img.shields.io/badge/Portfolio-joshuaonyekachukwu.pro-1d6af5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://capital-os-nine.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Capital_OS-Live-0d0d0d?style=for-the-badge&logo=vercel&logoColor=white" alt="Capital OS live demo" /></a>
-<a href="https://medium.com/@semekjoshua" target="_blank"><img src="https://img.shields.io/badge/Medium-Writing-d99a2b?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-<a href="mailto:onyekachukwujoshua39@gmail.com"><img src="https://img.shields.io/badge/Email-Direct-d99a2b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://linkedin.com/in/onyekachukwu-joshua" target="_blank"><img src="assets/badges/linkedin-connect.svg" alt="LinkedIn" /></a>
+<a href="https://www.joshuaonyekachukwu.pro" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-joshuaonyekachukwu.pro-262626?style=for-the-badge&labelColor=000000&logo=vercel&logoColor=ffffff" alt="Portfolio" /></a>
+<a href="https://capital-os-nine.vercel.app" target="_blank"><img src="https://img.shields.io/badge/CAPITAL_OS-Live-262626?style=for-the-badge&labelColor=000000&logo=vercel&logoColor=ffffff" alt="Capital OS live demo" /></a>
+<a href="https://medium.com/@semekjoshua" target="_blank"><img src="https://img.shields.io/badge/MEDIUM-Writing-262626?style=for-the-badge&labelColor=000000&logo=medium&logoColor=ffffff" alt="Medium" /></a>
+<a href="mailto:onyekachukwujoshua39@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Direct-262626?style=for-the-badge&labelColor=000000&logo=gmail&logoColor=ffffff" alt="Email" /></a>
 </p>
 
 <p align="center">
