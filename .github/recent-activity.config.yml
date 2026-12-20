@@ -1,7 +1,7 @@
 settings:
   username: "Joshua-Onyekachukwu"
   commit_msg: "chore: refresh recent activity"
-  max_lines: 10
+  max_lines: 6
   readme_file: "./README.md"
   disabled_events:
     - "comments"
@@ -15,7 +15,7 @@ settings:
   line_prefix: "{NUM}. "
 messages:
   comments: "Commented on {ID} in {REPO}"
-  push: "Pushed {AMOUNT} commit(s) to {REPO}"
+  push: "Pushed to {REPO}"
   issue_opened: "Opened issue {ID} in {REPO}"
   issue_closed: "Closed issue {ID} in {REPO}"
   pr_opened: "Opened PR {ID} in {REPO}"
