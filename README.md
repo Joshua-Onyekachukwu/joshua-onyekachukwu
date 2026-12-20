@@ -1,231 +1,224 @@
-<!--
-  Joshua Onyekachukwu - GitHub Profile README (DRAFT v2)
-  Changes vs live version:
-    - Capital OS featured as flagship (was missing entirely)
-    - 16VC WF26 fellowship + MScFE (WQU) credentials added
-    - Positioning updated to current focus
-    - Recent Activity "undefined commit(s)" bug fixed in .github/recent-activity.config.yml
--->
-
 <div align="center">
 
-# Joshua Onyekachukwu
+<img src="assets/hero.svg" alt="Joshua Onyekachukwu, senior WordPress and frontend engineer, founder of Capital OS" width="100%" />
 
-### Founder, Capital OS · 16VC Winter Fellow (WF26) · Software Engineer · MScFE Candidate
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1600&color=1D6AF5&center=true&vCenter=true&width=740&lines=Senior+WordPress+and+Frontend+Engineer;React+%26+Next.js+with+TypeScript+and+AI;Founder+of+Capital+OS+%C2%B7+16VC+WF26+Fellow;Open+to+contract+roles+and+paid+trial+tasks" alt="Senior WordPress and frontend engineer. React and Next.js with TypeScript and AI. Founder of Capital OS. Open to contract roles." />
 
-> Building AI-powered fundraising infrastructure - and the systems that make it durable.
+<br />
 
-<!-- Status + links -->
-[![Capital OS — Live](https://img.shields.io/badge/Capital_OS-Live_Demo-0d0d0d?style=flat-square&logo=vercel&logoColor=ffffff&color=1d6af5)](https://capital-os-nine.vercel.app)
-[![16VC WF26](https://img.shields.io/badge/16VC-Winter_Fellowship_WF26-0d0d0d?style=flat-square&color=d99a2b)](https://www.linkedin.com/in/onyekachukwu-joshua)
-[![Profile Views](https://komarev.com/ghpvc/?username=joshua-onyekachukwu&color=1d6af5&style=flat-square)](https://github.com/joshua-onyekachukwu)
-[![Open to Work](https://img.shields.io/badge/Open_to_Senior_Roles-Remote_%C2%B7_US_Relocation-0d0d0d?style=flat-square&color=d99a2b)](https://www.joshuaonyekachukwu.pro)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d0d0d?style=flat-square&logo=linkedin&logoColor=ffffff&color=1d6af5)](https://linkedin.com/in/onyekachukwu-joshua)
-[![Portfolio](https://img.shields.io/badge/Portfolio-joshuaonyekachukwu.pro-0d0d0d?style=flat-square&logo=vercel&logoColor=ffffff&color=1d6af5)](https://www.joshuaonyekachukwu.pro)
-[![Medium](https://img.shields.io/badge/Medium-Writings-0d0d0d?style=flat-square&logo=medium&logoColor=ffffff&color=d99a2b)](https://medium.com/@semekjoshua)
-[![Email](https://img.shields.io/badge/Email-Direct-0d0d0d?style=flat-square&logo=gmail&logoColor=ffffff&color=d99a2b)](mailto:onyekachukwujoshua39@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-joshuaonyekachukwu.pro-1d6af5?style=flat-square&logo=vercel&logoColor=ffffff)](https://www.joshuaonyekachukwu.pro)
+[![CV](https://img.shields.io/badge/CV-Download-d99a2b?style=flat-square&logo=adobeacrobatreader&logoColor=ffffff)](https://www.joshuaonyekachukwu.pro/cv/Joshua_Onyekachukwu_CV.pdf)
+[![Email](https://img.shields.io/badge/Email-onyekachukwujoshua39%40gmail.com-d99a2b?style=flat-square&logo=gmail&logoColor=ffffff)](mailto:onyekachukwujoshua39@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1d6af5?style=flat-square&logo=linkedin&logoColor=ffffff)](https://linkedin.com/in/onyekachukwu-joshua)
+[![Medium](https://img.shields.io/badge/Medium-Writing-d99a2b?style=flat-square&logo=medium&logoColor=ffffff)](https://medium.com/@semekjoshua)
+[![Capital OS](https://img.shields.io/badge/Capital_OS-Live-1d6af5?style=flat-square&logo=vercel&logoColor=ffffff)](https://capital-os-nine.vercel.app)
+![Profile views](https://komarev.com/ghpvc/?username=joshua-onyekachukwu&color=1d6af5&style=flat-square)
+
+<br />
+
+<a href="#about">About</a> · <a href="#what-i-build">What I build</a> · <a href="#live-work">Live work</a> · <a href="#wordpress-and-client-work">Client work</a> · <a href="#work-with-me">Work with me</a> · <a href="#stack">Stack</a> · <a href="#writing">Writing</a> · <a href="#github-activity">Activity</a> · <a href="#connect">Connect</a>
 
 </div>
 
 ---
 
-## Featured
+## About
 
-### Capital OS — AI-Powered Fundraising Operating System
+I am a senior WordPress and frontend engineer, and the founder of **Capital OS**, selected for the **16VC Winter Fellowship WF26**.
 
-The system I am building right now. Capital OS gives startup founders a single
-operating layer for the entire raise: discovering relevant investors, scoring
-fit with written explanations, drafting personalized outreach, sending
-compliantly, and managing the pipeline to close.
+I build WordPress and WooCommerce sites with Elementor, custom PHP and ACF. I also build React and Next.js products with TypeScript and AI. I have built **250+ WordPress sites in three years** and shipped **25+ products** across fintech, healthcare, SaaS and e-commerce.
+
+I am based in Abuja, Nigeria (UTC+1). I am open to **contract work at 20 to 30 hours a week** and to full-time roles, remote worldwide or on-site in the US. I answer email the same day and I offer a **paid trial task** so you can judge the work before a longer contract.
+
+Currently I am building Capital OS, completing an MSc in Financial Engineering at WorldQuant University, and working across frontend, backend and AI at **VFXB**.
+
+---
+
+## What I build
+
+| Focus | What you get |
+|---|---|
+| **WordPress and WooCommerce** | Business sites and stores on Elementor, custom PHP and ACF. Content models the team can edit without a developer. Migrations, speed work and site care. |
+| **React and Next.js** | TypeScript frontends, dashboards and product flows. Clean components, accessible interfaces and API integration. |
+| **AI systems** | LLM features, RAG pipelines and agent workflows using OpenAI, Anthropic, LangChain and LangGraph. Built to run in production, not only in a demo. |
+
+---
+
+## Featured project
+
+### Capital OS: AI-powered fundraising operating system
+
+The system I am building right now. Capital OS gives startup founders one operating layer for the whole raise: finding relevant investors, scoring fit with written reasons, drafting personal outreach, sending it compliantly, and managing the pipeline to close.
 
 | | |
 |---|---|
 | **Live product** | [capital-os-nine.vercel.app](https://capital-os-nine.vercel.app) |
-| **Investor database** | 24,379 records - SEC 13F / Form D / IAPD filings + curated imports |
-| **Fit engine** | Deterministic 7-factor scoring, explanation per factor |
-| **Pipeline** | 11-stage fundraising CRM with campaigns, sequences, analytics |
-| **Outreach** | AI-drafted, investor-specific emails - Gmail / Graph / SMTP, CAN-SPAM compliant, open/click tracking |
+| **Investor database** | 24,379 records from SEC 13F, Form D and IAPD filings, plus curated imports |
+| **Fit engine** | Deterministic 7-factor scoring with an explanation for each factor |
+| **Pipeline** | 11-stage fundraising CRM with campaigns, sequences and analytics |
+| **Outreach** | Investor-specific email drafts through Gmail, Graph or SMTP. CAN-SPAM compliant with open and click tracking |
 | **Billing** | Credit-based plans with Stripe checkout |
-| **Stack** | Next.js 16 · React 19 · TypeScript · Supabase (Postgres + RLS) · NVIDIA NIM · Vercel |
-| **Quality** | 0 type errors · 341 passing tests · production build green |
+| **Stack** | Next.js 16 · React 19 · TypeScript · Supabase (Postgres and RLS) · NVIDIA NIM · Vercel |
+| **Quality** | Type checked, tested and production build passing |
 
-*Private codebase - the product is the proof.*
-
----
-
-## Who I Am
-
-I build **production-grade systems** designed to hold under scale, complexity,
-and real-world operational pressure. My work sits where deep technical
-architecture meets business leverage - engineering not just for functionality,
-but for durability, trust, and sustained advantage.
-
-Currently I am founder of **Capital OS** (selected for the **16VC Winter
-Fellowship WF26**), and I am completing an **MSc in Financial Engineering at
-WorldQuant University** - which is why my recent work leans hard into
-financial data, econometrics, and decision systems.
-
-Earlier systems I designed and shipped include **IBIAS** (decision
-intelligence), **TAXwise** (Nigerian tax compliance infrastructure), and
-**Lockedin** (a behavioral commitment platform where users stake money on
-goals).
-
-Based in Abuja, Nigeria · Available for remote engagements and advisory across
-**fintech, AI systems, and vertical SaaS**.
+*Private codebase. The live product is the proof.*
 
 ---
 
-## What I Build
+## Live work
 
-- Scalable full-stack systems - from zero to production
-- Decision engines grounded in structured analytics
-- Financial and operational intelligence infrastructure
-- Automation frameworks that reduce cognitive load
-- Vertical SaaS platforms engineered for defensibility
-- Behavioral and compliance systems built on high-trust architecture
-- AI-native products powered by LangChain, LangGraph, and Anthropic APIs
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **Persona** | AI agent that builds a professional profile and a weekly plan, with a full product flow | TypeScript, React, AI agents | [Live](https://persona-smm.vercel.app/) · [Code](https://github.com/Joshua-Onyekachukwu/persona) |
+| **Provance** | AI media verification with explainable evidence and reports | JavaScript, AI, full stack | [Live](https://provanc3.vercel.app/) · [Code](https://github.com/Joshua-Onyekachukwu/provance-original) |
+| **ORQ8** | AI employee platform with approvals, budgets and multi-role workflows | TypeScript, React, dashboards | [Live](https://orq8.vercel.app/) · [Code](https://github.com/Joshua-Onyekachukwu/orq8) |
+| **LockedIn** | Behavioural commitment platform where users stake money on goals | TypeScript, full stack | [Live](https://lock3din.vercel.app/) · [Code](https://github.com/Joshua-Onyekachukwu/lockedin) |
+| **NEOP** | Nigeria 2027 election observation with live results and evidence | PLpgSQL, web, maps | [Live](https://ngeop.vercel.app/) · [Code](https://github.com/Joshua-Onyekachukwu/NEOP) |
+| **Atomity** | Kubernetes cost explorer with drill-down across clusters, namespaces and pods | TypeScript, Next.js, charts | [Live](https://atomity-cloud-cost.vercel.app/) · [Code](https://github.com/Joshua-Onyekachukwu/atomity-cloud-cost) |
 
----
+<details>
+<summary><strong>More projects and open source</strong></summary>
 
-## Active Projects
+<br />
 
-| Project | Description | Repo |
+| Project | What it is | Code |
 |---|---|---|
-| **Capital OS** | AI-powered fundraising OS - investor discovery, fit scoring, outreach, pipeline | [Live demo](https://capital-os-nine.vercel.app) |
-| **IBIAS** | Decision intelligence platform - converts operational data into strategic clarity | [ibias](https://github.com/Joshua-Onyekachukwu/ibias) [![Stars](https://img.shields.io/github/stars/Joshua-Onyekachukwu/ibias?style=flat-square&label=stars&color=1d6af5)](https://github.com/Joshua-Onyekachukwu/ibias/stargazers) [![Forks](https://img.shields.io/github/forks/Joshua-Onyekachukwu/ibias?style=flat-square&label=forks&color=d99a2b)](https://github.com/Joshua-Onyekachukwu/ibias/forks) |
-| **TAXwise** | Financial compliance infrastructure for the Nigerian market | [TaxWise](https://github.com/Joshua-Onyekachukwu/TaxWise) [![Stars](https://img.shields.io/github/stars/Joshua-Onyekachukwu/TaxWise?style=flat-square&label=stars&color=1d6af5)](https://github.com/Joshua-Onyekachukwu/TaxWise/stargazers) [![Forks](https://img.shields.io/github/forks/Joshua-Onyekachukwu/TaxWise?style=flat-square&label=forks&color=d99a2b)](https://github.com/Joshua-Onyekachukwu/TaxWise/forks) |
-| **Lockedin** | Behavioral commitment platform - users stake money on personal goals | [lockedin](https://github.com/Joshua-Onyekachukwu/lockedin) [![Stars](https://img.shields.io/github/stars/Joshua-Onyekachukwu/lockedin?style=flat-square&label=stars&color=1d6af5)](https://github.com/Joshua-Onyekachukwu/lockedin/stargazers) [![Forks](https://img.shields.io/github/forks/Joshua-Onyekachukwu/lockedin?style=flat-square&label=forks&color=d99a2b)](https://github.com/Joshua-Onyekachukwu/lockedin/forks) |
+| **IBIAS** | Decision intelligence platform that turns operational data into plain-English answers | [ibias](https://github.com/Joshua-Onyekachukwu/ibias) |
+| **TAXwise** | Tax and financial compliance infrastructure for the Nigerian market | [TaxWise](https://github.com/Joshua-Onyekachukwu/TaxWise) |
+| **Slate** | TypeScript full-stack monorepo with web, API and worker apps, an AI pipeline and shared packages | [slate](https://github.com/Joshua-Onyekachukwu/slate) |
+| **CRM** | Open-source, agentic-first customer relationship management | [crm](https://github.com/Joshua-Onyekachukwu/crm) |
+| **PlaceTrack** | ML placement predictor that scores student outcomes from CGPA, internships and skills | [PlaceTrack-AI-Dashboard](https://github.com/Joshua-Onyekachukwu/PlaceTrack-AI-Dashboard) |
+| **Revit Uninstaller** | PowerShell and batch comparison for a clean Revit 2026 uninstall, with a Medium guide | [Revit_Unistaller_Script](https://github.com/Joshua-Onyekachukwu/Revit_Unistaller_Script) |
+
+</details>
 
 ---
 
-## Open Source & Experiments
+## WordPress and client work
 
-| Project | Description | Repo |
+Live sites built with WordPress, Elementor, WooCommerce, ACF and custom PHP.
+
+| Site | Focus | Link |
 |---|---|---|
-| **Slate** | TypeScript full-stack monorepo - web, API, and worker apps with an AI pipeline, shared packages, and docs-driven architecture | [slate](https://github.com/Joshua-Onyekachukwu/slate) [![Stars](https://img.shields.io/github/stars/Joshua-Onyekachukwu/slate?style=flat-square&label=stars&color=1d6af5)](https://github.com/Joshua-Onyekachukwu/slate/stargazers) [![Forks](https://img.shields.io/github/forks/Joshua-Onyekachukwu/slate?style=flat-square&label=forks&color=d99a2b)](https://github.com/Joshua-Onyekachukwu/slate/forks) |
-| **CRM** | Open-source, agentic-first CRM - AI-assisted customer relationship management | [crm](https://github.com/Joshua-Onyekachukwu/crm) [![Stars](https://img.shields.io/github/stars/Joshua-Onyekachukwu/crm?style=flat-square&label=stars&color=1d6af5)](https://github.com/Joshua-Onyekachukwu/crm/stargazers) [![Forks](https://img.shields.io/github/forks/Joshua-Onyekachukwu/crm?style=flat-square&label=forks&color=d99a2b)](https://github.com/Joshua-Onyekachukwu/crm/forks) |
-| **Atomity** | Kubernetes cost explorer - scroll-driven drill-down across clusters, namespaces, and pods | [atomity-cloud-cost](https://github.com/Joshua-Onyekachukwu/atomity-cloud-cost) [![Stars](https://img.shields.io/github/stars/Joshua-Onyekachukwu/atomity-cloud-cost?style=flat-square&label=stars&color=1d6af5)](https://github.com/Joshua-Onyekachukwu/atomity-cloud-cost/stargazers) [![Forks](https://img.shields.io/github/forks/Joshua-Onyekachukwu/atomity-cloud-cost?style=flat-square&label=forks&color=d99a2b)](https://github.com/Joshua-Onyekachukwu/atomity-cloud-cost/forks) |
-| **PlaceTrack** | ML placement predictor - Streamlit dashboard scoring student outcomes from CGPA, internships, and skills | [PlaceTrack-AI-Dashboard](https://github.com/Joshua-Onyekachukwu/PlaceTrack-AI-Dashboard) [![Stars](https://img.shields.io/github/stars/Joshua-Onyekachukwu/PlaceTrack-AI-Dashboard?style=flat-square&label=stars&color=1d6af5)](https://github.com/Joshua-Onyekachukwu/PlaceTrack-AI-Dashboard/stargazers) [![Forks](https://img.shields.io/github/forks/Joshua-Onyekachukwu/PlaceTrack-AI-Dashboard?style=flat-square&label=forks&color=d99a2b)](https://github.com/Joshua-Onyekachukwu/PlaceTrack-AI-Dashboard/forks) |
-| **Revit Uninstaller** | PowerShell vs batch comparison for a complete Revit 2026 uninstall - the subject of my Medium guide | [Revit_Unistaller_Script](https://github.com/Joshua-Onyekachukwu/Revit_Unistaller_Script) [![Stars](https://img.shields.io/github/stars/Joshua-Onyekachukwu/Revit_Unistaller_Script?style=flat-square&label=stars&color=1d6af5)](https://github.com/Joshua-Onyekachukwu/Revit_Unistaller_Script/stargazers) [![Forks](https://img.shields.io/github/forks/Joshua-Onyekachukwu/Revit_Unistaller_Script?style=flat-square&label=forks&color=d99a2b)](https://github.com/Joshua-Onyekachukwu/Revit_Unistaller_Script/forks) |
+| **Novacelle Enterprises** | Corporate site with structured service pages, ACF content and a request form | [novacelleenterprises.com](https://novacelleenterprises.com/) |
+| **VokeFind** | WooCommerce fragrance store in Ghana with catalogue, collections and checkout | [vokefind.com](https://vokefind.com/) |
+| **FogaGood** | Perfume brand site with hero, about, catalogue and shop flow | [fogagood.com](https://fogagood.com/) |
+| **The Innovara** | Family clothing store with men's, women's and kids' collections | [theinnovara.com](https://theinnovara.com/) |
+| **Valenzaar** | Fragrance retailer with curated collections, brand story and shop flow | [valenzaar.com](https://valenzaar.com/) |
+| **MyHorizonyx** | Travel and tours site with flights, visa support and holiday packages | [myhorizonyx.com](https://myhorizonyx.com/) |
 
 ---
 
-## Selected Client Work
+## Work with me
 
-All built on **WordPress + Elementor** for SMBs and startups.
+- **WordPress and WooCommerce builds.** Elementor, custom PHP, ACF content models, migrations, speed work and handover.
+- **Frontend and product work.** React, Next.js and TypeScript.
+- **AI integration.** LLM features, RAG pipelines and agent workflows.
+- **How I work.** 20 to 30 hours a week. Remote worldwide, UTC+1. Same-day replies. A paid trial task is available before a longer contract.
 
-| Client | Site | Focus |
-|---|---|---|
-| Dyers Myers | [dyersmyers.com](https://dyersmyers.com/) | Business website |
-| Zelphora Styles | [zelphorastyles.com](https://zelphorastyles.com/) | Fashion e-commerce |
-| VokeFind | [vokefind.com](https://vokefind.com/) | Business website |
-| Novacelle Enterprises | [novacelleenterprises.com](https://novacelleenterprises.com/) | Corporate website |
-| FogaGood | [fogagood.com](https://fogagood.com/) | Business website |
-| The Innovara | [theinnovara.com](https://theinnovara.com/) | Company website |
-| Valenzaar | [valenzaar.com](https://valenzaar.com/) | Business website |
-| Horizonyx | [myhorizonyx.com](https://myhorizonyx.com/) | Corporate website |
+Send the page list or a small task, and I will return a clear scope and a fixed price or rate.
+
+<p>
+<a href="mailto:onyekachukwujoshua39@gmail.com"><img src="https://img.shields.io/badge/Email_me-Start_a_conversation-d99a2b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Joshua" /></a>
+<a href="https://www.joshuaonyekachukwu.pro"><img src="https://img.shields.io/badge/Portfolio-See_the_work-1d6af5?style=for-the-badge&logo=vercel&logoColor=white" alt="Open the portfolio" /></a>
+<a href="https://www.joshuaonyekachukwu.pro/cv/Joshua_Onyekachukwu_CV.pdf"><img src="https://img.shields.io/badge/CV-Download-0d0d0d?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download the CV" /></a>
+</p>
+
+---
+
+## Stack
+
+<p align="center">
+  <strong>WordPress and frontend</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=wordpress,woocommerce,elementor,php,react,nextjs,ts,nodejs&theme=dark" alt="WordPress, WooCommerce, Elementor, PHP, React, Next.js, TypeScript, Node.js" />
+  <br />
+  <sub>WordPress · WooCommerce · Elementor · PHP · ACF · React · Next.js · TypeScript · Node.js · Tailwind CSS</sub>
+</p>
+
+<p align="center">
+  <strong>AI and data</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,pandas,numpy,langchain,openai&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, Pandas, NumPy, LangChain, OpenAI" />
+  <br />
+  <sub>Python · PyTorch · TensorFlow · scikit-learn · Pandas · NumPy · LangChain · LangGraph · OpenAI API · Anthropic API · RAG</sub>
+</p>
+
+<p align="center">
+  <strong>Cloud and infrastructure</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,redis,postgres,supabase,aws,vercel&theme=dark" alt="Docker, Kubernetes, Terraform, Redis, PostgreSQL, Supabase, AWS, Vercel" />
+  <br />
+  <sub>Docker · Kubernetes · Terraform · PostgreSQL · Supabase · Redis · AWS · Vercel · Git · CI/CD</sub>
+</p>
+
+<p align="center">
+  <strong>Quant and econometrics</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=python,jupyter,git&theme=dark" alt="Python, Jupyter, Git" />
+  <br />
+  <sub>MSc Financial Engineering (WQU) · Time series · ARIMA · Regression · Stochastic processes · Python</sub>
+</p>
 
 ---
 
 ## Writing
 
-- [Why Your React App Feels Slow (And How to Fix It)](https://medium.com/@semekjoshua/why-your-react-app-feels-slow-and-how-to-fix-it-4137831330b5)
-- [Building RAG Pipelines That Actually Work in Production](https://medium.com/@semekjoshua/building-rag-pipelines-that-actually-work-in-production-ca8fce4d423e)
-- [Will AI Replace You as a Software Engineer?](https://medium.com/@semekjoshua/will-ai-replace-you-as-a-software-engineer-120ac122690a)
-- [Building a Complete Revit 2026 Uninstall Solution: PowerShell vs Batch Scripts](https://medium.com/@semekjoshua/building-a-complete-revit-2026-uninstall-solution-powershell-vs-batch-scripts-89d29baf9126)
+- [Why your React app feels slow, and how to fix it](https://medium.com/@semekjoshua/why-your-react-app-feels-slow-and-how-to-fix-it-4137831330b5)
+- [Building RAG pipelines that actually work in production](https://medium.com/@semekjoshua/building-rag-pipelines-that-actually-work-in-production-ca8fce4d423e)
+- [Will AI replace you as a software engineer?](https://medium.com/@semekjoshua/will-ai-replace-you-as-a-software-engineer-120ac122690a)
+- [Building a complete Revit 2026 uninstall solution: PowerShell vs batch scripts](https://medium.com/@semekjoshua/building-a-complete-revit-2026-uninstall-solution-powershell-vs-batch-scripts-89d29baf9126)
 
 ---
 
-## Engineering Principles
+## How I work
 
-| | |
+| Principle | In practice |
 |---|---|
-| **Architecture First** | Systems are designed for longevity before features are layered on top. |
-| **Revenue Alignment** | Software must connect to measurable business impact. |
-| **Durability Over Speed** | Shortcuts accumulate debt. Structure compounds value. |
-| **Systems Thinking** | Problems are rarely isolated. I design at the ecosystem level. |
-| **Clarity Over Complexity** | Elegant systems outperform impressive ones. |
-| **Trust by Design** | Compliance, auditability, and transparency are load-bearing, not afterthoughts. |
+| **Architecture first** | I design for longevity before I layer on features. |
+| **Revenue alignment** | Software must connect to a measurable business result. |
+| **Durability over speed** | Shortcuts become debt. Structure compounds value. |
+| **Trust by design** | Compliance, auditability and transparency are part of the system. |
 
 ---
 
-## Core Systems
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,python,react,nextjs,nodejs,postgres,supabase,aws" alt="Core stack icons" />
-  <br />
-  <sub>TypeScript · Python · React · Next.js · Node.js · PostgreSQL · Supabase · AWS</sub>
-</p>
-
-## AI & Data
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy,opencv,langchain,openai" alt="AI and data stack icons" />
-  <br />
-  <sub>PyTorch · TensorFlow · scikit-learn · Pandas · NumPy · OpenCV</sub>
-  <br />
-  <sub>LangChain · LangGraph · OpenAI API · Anthropic API · RAG · Agent Architectures</sub>
-</p>
-
-## Cloud & Infra
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,redis,mongodb,vercel,git,github" alt="Cloud and infrastructure icons" />
-  <br />
-  <sub>Docker · Kubernetes · Terraform · Redis · MongoDB · Vercel · Git · CI/CD</sub>
-</p>
-
-## Quant & Econometrics
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,jupyter,git" alt="Quant stack icons" />
-  <br />
-  <sub>MSc Financial Engineering (WQU) · Time Series · ARIMA · Regression · Stochastic Processes · Python</sub>
-</p>
-
----
-
-## Current Focus
-
-- **Capital OS** - scaling the investor database, evidence enrichment, and the outreach engine
-- Completing **MScFE at WorldQuant University** - financial econometrics and time-series systems
-- Designing decision-native financial infrastructure
-- Engineering high-trust compliance systems
-- Building vertically integrated SaaS platforms
-- Open to senior full-stack, AI engineering, and advisory engagements
-
----
-
-## Engineering Activity
+## GitHub activity
 
 <div align="center">
 
 <table border="0" cellspacing="0" cellpadding="8" style="border-collapse: collapse;">
 <tr>
 <td>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joshua-onyekachukwu&theme=github_dark" height="160" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joshua-onyekachukwu&theme=github_dark" height="160" alt="GitHub stats" />
 </td>
 <td>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=joshua-onyekachukwu&hide_border=true&background=0d0d0d&stroke=1d6af5&ring=1d6af5&fire=d99a2b&currStreakNum=f5f5f5&sideNums=f5f5f5&currStreakLabel=a0a0a0&sideLabels=a0a0a0&dates=a0a0a0&border_radius=10" height="160" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=joshua-onyekachukwu&hide_border=true&background=0d0d0d&stroke=1d6af5&ring=1d6af5&fire=d99a2b&currStreakNum=f5f5f5&sideNums=f5f5f5&currStreakLabel=a0a0a0&sideLabels=a0a0a0&dates=a0a0a0&border_radius=10" height="160" alt="GitHub streak" />
+</td>
+</tr>
+<tr>
+<td>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joshua-onyekachukwu&theme=github_dark" alt="Repositories per language" />
+</td>
+<td>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshua-onyekachukwu&layout=compact&bg_color=0d0d0d&title_color=1d6af5&text_color=a0a0a0&border_color=1d6af5&hide_border=false&border_radius=10" height="160" alt="Top languages" />
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joshua-onyekachukwu&theme=github_dark" />
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joshua-onyekachukwu&theme=github_dark" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joshua-onyekachukwu&theme=github_dark" alt="Profile summary" />
 </td>
 </tr>
 </table>
+
+<p><em>Contribution snake, refreshed every day</em></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joshua-Onyekachukwu/joshua-onyekachukwu/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Joshua-Onyekachukwu/joshua-onyekachukwu/output/snake.svg" />
+  <img alt="Animated snake that moves through my GitHub contribution graph" src="https://raw.githubusercontent.com/Joshua-Onyekachukwu/joshua-onyekachukwu/output/snake.svg" width="100%" />
+</picture>
 
 </div>
 
 ---
 
-## Recent Activity
+## Recent activity
 
 <!--RECENT_ACTIVITY:start-->
 <!--RECENT_ACTIVITY:end-->
@@ -238,25 +231,23 @@ All built on **WordPress + Elementor** for SMBs and startups.
 ## Connect
 
 <p align="center">
-<a href="https://linkedin.com/in/onyekachukwu-joshua" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Professional-1d6af5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.joshuaonyekachukwu.pro" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-joshuaonyekachukwu.pro-1d6af5?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://capital-os-nine.vercel.app" target="_blank">
-  <img src="https://img.shields.io/badge/Capital_OS-Live-0d0d0d?style=for-the-badge&logo=vercel&logoColor=white&color=1d6af5" />
-</a>
-<a href="https://medium.com/@semekjoshua" target="_blank">
-  <img src="https://img.shields.io/badge/Medium-Writings-d99a2b?style=for-the-badge&logo=medium&logoColor=white" />
-</a>
-<a href="mailto:onyekachukwujoshua39@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Direct-d99a2b?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<a href="https://linkedin.com/in/onyekachukwu-joshua" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-1d6af5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.joshuaonyekachukwu.pro" target="_blank"><img src="https://img.shields.io/badge/Portfolio-joshuaonyekachukwu.pro-1d6af5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://capital-os-nine.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Capital_OS-Live-0d0d0d?style=for-the-badge&logo=vercel&logoColor=white" alt="Capital OS live demo" /></a>
+<a href="https://medium.com/@semekjoshua" target="_blank"><img src="https://img.shields.io/badge/Medium-Writing-d99a2b?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+<a href="mailto:onyekachukwujoshua39@gmail.com"><img src="https://img.shields.io/badge/Email-Direct-d99a2b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <sub>Abuja, Nigeria · UTC+1 · Open to contract and full-time roles, remote worldwide or on-site in the US</sub>
 </p>
 
 ---
 
 <p align="center">
   <i>Software is infrastructure. Infrastructure compounds. Discipline sustains it.</i>
+</p>
+
+<p align="center">
+  <a href="#top"><sub>Back to top</sub></a>
 </p>
